@@ -3,347 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MK 47 Archives • Lia Blue • Ocean Majesty • Radio Makoto</title>
+    <title>MK 47 Archives</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap');
-        
-        :root {
-            --accent: #67e8f9;
-        }
-        
-        body {
-            font-family: 'Inter', system_ui, sans-serif;
-        }
-        
-        .heading-serif {
-            font-family: 'Playfair Display', Georgia, serif;
-        }
-
-        .section {
-            scroll-margin-top: 80px;
-        }
-
-        .nav-active {
-            color: #67e8f9;
-            border-bottom: 2px solid #67e8f9;
-        }
-
-        .card-hover {
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-        
-        .card-hover:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
-        }
-
-        .accent-text {
-            color: #67e8f9;
-        }
-
-        .dark-bg {
-            background-color: #0a0a12;
-        }
-    </style>
 </head>
 <body class="bg-zinc-950 text-white">
-    <!-- Navbar -->
-    <nav class="bg-zinc-900 border-b border-zinc-800 sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
-            <div class="flex items-center gap-x-3">
-                <div class="w-9 h-9 bg-sky-400 rounded-full flex items-center justify-center">
-                    <span class="text-zinc-950 font-bold text-xl tracking-tighter">MK</span>
-                </div>
-                <div>
-                    <span class="font-semibold text-2xl tracking-tight">MK 47 Archives</span>
-                </div>
-            </div>
-            
-            <div class="hidden md:flex items-center gap-x-8 text-sm font-medium">
-                <a href="#ocean" class="hover:text-sky-300 transition-colors">Ocean Majesty</a>
-                <a href="#lia" class="hover:text-sky-300 transition-colors">Lia Blue</a>
-                <a href="#archives" class="hover:text-sky-300 transition-colors">MK 47 Archives</a>
-                <a href="#radio" class="hover:text-sky-300 transition-colors">Radio Makoto</a>
-            </div>
-            
-            <div class="flex items-center gap-x-4">
-                <a href="https://www.fanvue.com/blueblondie.x" target="_blank"
-                   class="px-5 py-2.5 bg-white text-zinc-950 hover:bg-sky-300 transition-all font-semibold text-sm rounded-full flex items-center gap-x-2">
-                    <i class="fas fa-lock mr-1"></i>
-                    <span>Únete en Fanvue</span>
-                </a>
-                
-                <!-- Mobile menu -->
-                <div class="md:hidden">
-                    <button id="mobile-menu-btn" class="p-2">
-                        <i class="fas fa-bars text-xl"></i>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero -->
-    <header class="max-w-5xl mx-auto px-6 pt-16 pb-20 text-center">
-        <div class="inline-flex items-center gap-x-2 bg-zinc-900 px-4 py-1.5 rounded-full text-sm mb-6 border border-zinc-800">
-            <div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
-            <span class="font-medium">Archivo creativo vivo desde 2015</span>
-        </div>
+    <div class="max-w-4xl mx-auto p-8 text-center">
+        <h1 class="text-6xl font-bold mb-6">MK 47 Archives</h1>
+        <p class="text-2xl mb-8">El universo creativo de Lia Blue</p>
         
-        <h1 class="text-6xl md:text-7xl font-semibold tracking-tighter heading-serif mb-4">
-            MK 47 Archives
-        </h1>
-        <p class="text-2xl text-zinc-400 max-w-md mx-auto mb-8">
-            Donde la moda, el arte, el deseo y la radio se encuentran.
-        </p>
-        
-        <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="#lia" 
-               class="px-8 py-4 bg-sky-400 hover:bg-sky-300 transition-all text-zinc-950 font-semibold rounded-2xl flex items-center justify-center gap-x-3 text-lg">
-                <span>Explorar el universo</span>
+        <div class="space-y-8 my-12">
+            <a href="https://www.fanvue.com/blueblondie.x" target="_blank" 
+               class="block bg-pink-600 hover:bg-pink-500 py-6 text-2xl font-bold rounded-3xl">
+                Entrar en Fanvue (Lia Blue)
             </a>
-            <a href="https://www.fanvue.com/blueblondie.x" target="_blank"
-               class="px-8 py-4 border border-white/70 hover:bg-white/5 transition-all font-semibold rounded-2xl flex items-center justify-center gap-x-3 text-lg">
-                <i class="fas fa-play mr-2"></i>
-                <span>Ver contenido exclusivo</span>
-            </a>
-        </div>
-    </header>
-
-    <!-- El Universo -->
-    <div class="max-w-5xl mx-auto px-6 pb-16">
-        <div class="text-center mb-10">
-            <span class="text-sky-400 text-sm tracking-[3px] font-semibold">EL UNIVERSO MK 47</span>
-            <h2 class="text-4xl font-semibold tracking-tight mt-2">Todo conectado. Todo con sentido.</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-zinc-900 p-8 rounded-3xl">
+                    <h3 class="text-xl font-bold">Ocean Majesty</h3>
+                    <p class="text-zinc-400">Moda y accesorios</p>
+                </div>
+                <div class="bg-zinc-900 p-8 rounded-3xl">
+                    <h3 class="text-xl font-bold">MK 47 Archives</h3>
+                    <p class="text-zinc-400">Arte y detrás de cámaras</p>
+                </div>
+                <div class="bg-zinc-900 p-8 rounded-3xl">
+                    <h3 class="text-xl font-bold">Radio Makoto</h3>
+                    <p class="text-zinc-400">Archivo de 11 años</p>
+                </div>
+            </div>
         </div>
         
-        <div class="grid md:grid-cols-4 gap-4">
-            <div class="bg-zinc-900 p-6 rounded-3xl border border-zinc-800">
-                <i class="fas fa-tshirt text-3xl text-sky-400 mb-4"></i>
-                <h3 class="font-semibold text-xl mb-2">Ocean Majesty</h3>
-                <p class="text-zinc-400 text-sm">Ropa y accesorios de Lia y Phoenix. Elegancia con alma.</p>
-            </div>
-            <div class="bg-zinc-900 p-6 rounded-3xl border border-zinc-800">
-                <i class="fas fa-camera text-3xl text-sky-400 mb-4"></i>
-                <h3 class="font-semibold text-xl mb-2">Lia Blue</h3>
-                <p class="text-zinc-400 text-sm">Contenido exclusivo y sin filtros en Fanvue.</p>
-            </div>
-            <div class="bg-zinc-900 p-6 rounded-3xl border border-zinc-800">
-                <i class="fas fa-palette text-3xl text-sky-400 mb-4"></i>
-                <h3 class="font-semibold text-xl mb-2">MK 47 Archives</h3>
-                <p class="text-zinc-400 text-sm">El arte que lo sostiene todo. Detrás de cada imagen.</p>
-            </div>
-            <div class="bg-zinc-900 p-6 rounded-3xl border border-zinc-800">
-                <i class="fas fa-headset text-3xl text-sky-400 mb-4"></i>
-                <h3 class="font-semibold text-xl mb-2">Radio Makoto</h3>
-                <p class="text-zinc-400 text-sm">11 años de ondas. El archivo sonoro sigue vivo.</p>
-            </div>
-        </div>
+        <p class="text-zinc-500">La web completa llegará en las próximas horas. ¡Gracias por la paciencia!</p>
     </div>
-
-    <!-- Ocean Majesty -->
-    <section id="ocean" class="section max-w-6xl mx-auto px-6 py-16 border-t border-zinc-800">
-        <div class="flex flex-col md:flex-row gap-10 items-center">
-            <div class="md:w-5/12">
-                <span class="uppercase tracking-[4px] text-xs text-sky-400 font-semibold">MODA CON ALMA</span>
-                <h2 class="text-5xl font-semibold tracking-tight mt-3 mb-6 heading-serif">Ocean Majesty</h2>
-                <p class="text-lg text-zinc-300 mb-8">Ropa y accesorios diseñados para Lia y Phoenix. Piezas que combinan elegancia, sensualidad y comodidad real. Colecciones limitadas y con historia.</p>
-                
-                <div class="flex gap-4">
-                    <button onclick="alert('Próximamente tienda completa. Mientras tanto, contacta por Instagram o Fanvue para pedidos especiales.')" 
-                            class="px-7 py-3.5 bg-white text-zinc-950 font-semibold rounded-2xl hover:bg-sky-300 transition-all flex-1 md:flex-none">
-                        Ver colección
-                    </button>
-                    <a href="#contact" class="px-7 py-3.5 border border-white/60 hover:bg-white/5 font-semibold rounded-2xl flex-1 md:flex-none text-center">
-                        Contactar
-                    </a>
-                </div>
-            </div>
-            
-            <div class="md:w-7/12 grid grid-cols-2 gap-4">
-                <div class="aspect-[4/3] bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800">
-                    <img src="https://picsum.photos/id/1011/800/600" class="w-full h-full object-cover" alt="Ocean Majesty - Colección">
-                </div>
-                <div class="aspect-[4/3] bg-zinc-900 rounded-3xl overflow-hidden border border-zinc-800">
-                    <img src="https://picsum.photos/id/1005/800/600" class="w-full h-full object-cover" alt="Ocean Majesty - Detalle">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Lia Blue -->
-    <section id="lia" class="section max-w-6xl mx-auto px-6 py-16 bg-zinc-900 rounded-3xl border border-zinc-800">
-        <div class="max-w-3xl mx-auto text-center">
-            <span class="text-sky-400 text-sm tracking-[3px]">CONTENIDO EXCLUSIVO</span>
-            <h2 class="text-5xl font-semibold tracking-tight mt-3 mb-4 heading-serif">Lia Blue</h2>
-            <p class="text-xl text-zinc-300 mb-8">Mi mundo sin filtros. Fotos, vídeos y momentos que solo ves aquí. El lugar donde me siento más libre.</p>
-            
-            <a href="https://www.fanvue.com/blueblondie.x" target="_blank"
-               class="inline-flex items-center justify-center gap-x-3 px-10 py-4 bg-gradient-to-r from-pink-500 to-rose-500 hover:from-pink-600 hover:to-rose-600 transition-all text-white font-bold text-xl rounded-3xl shadow-lg">
-                <i class="fas fa-lock"></i>
-                <span>Únete ahora en Fanvue</span>
-            </a>
-            
-            <p class="mt-4 text-sm text-zinc-500">Acceso inmediato • Contenido diario • Chat directo conmigo</p>
-        </div>
-    </section>
-
-    <!-- MK 47 Archives -->
-    <section id="archives" class="section max-w-6xl mx-auto px-6 py-20">
-        <div class="text-center mb-12">
-            <span class="text-sky-400 tracking-[4px] text-sm font-semibold">EL ARTE DETRÁS DE TODO</span>
-            <h2 class="text-5xl font-semibold tracking-tight mt-2 heading-serif">MK 47 Archives</h2>
-            <p class="max-w-md mx-auto mt-3 text-zinc-400">El estudio creativo donde nace todo: las fotos de Lia Blue, las colecciones de Ocean Majesty y el alma de cada proyecto.</p>
-        </div>
-        
-        <div class="grid md:grid-cols-3 gap-5">
-            <div class="card-hover bg-zinc-900 rounded-3xl p-6 border border-zinc-800">
-                <div class="aspect-video bg-zinc-800 rounded-2xl mb-5 overflow-hidden">
-                    <img src="https://picsum.photos/id/201/800/450" class="w-full h-full object-cover" alt="Arte MK47">
-                </div>
-                <h3 class="font-semibold text-xl">Series visuales</h3>
-                <p class="text-sm text-zinc-400 mt-1">Proyectos fotográficos y artísticos que exploran el cuerpo, la luz y la emoción.</p>
-            </div>
-            
-            <div class="card-hover bg-zinc-900 rounded-3xl p-6 border border-zinc-800">
-                <div class="aspect-video bg-zinc-800 rounded-2xl mb-5 overflow-hidden">
-                    <img src="https://picsum.photos/id/160/800/450" class="w-full h-full object-cover" alt="Detrás de cámaras">
-                </div>
-                <h3 class="font-semibold text-xl">Detrás de cámaras</h3>
-                <p class="text-sm text-zinc-400 mt-1">El proceso creativo real. Lo que no se ve en las fotos finales.</p>
-            </div>
-            
-            <div class="card-hover bg-zinc-900 rounded-3xl p-6 border border-zinc-800">
-                <div class="aspect-video bg-zinc-800 rounded-2xl mb-5 overflow-hidden">
-                    <img src="https://picsum.photos/id/251/800/450" class="w-full h-full object-cover" alt="Colaboraciones">
-                </div>
-                <h3 class="font-semibold text-xl">Colaboraciones</h3>
-                <p class="text-sm text-zinc-400 mt-1">Proyectos con otras artistas y marcas que comparten nuestra visión.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Radio Makoto -->
-    <section id="radio" class="section max-w-6xl mx-auto px-6 py-16 border-t border-zinc-800">
-        <div class="grid md:grid-cols-5 gap-10">
-            <div class="md:col-span-2">
-                <span class="text-sky-400 text-sm tracking-[3px]">11 AÑOS EN EL AIRE</span>
-                <h2 class="text-5xl font-semibold tracking-tight mt-3 mb-6 heading-serif">Radio Makoto</h2>
-                <p class="text-zinc-300">Mi proyecto más longevo. 11 años de radio, música, charlas y momentos únicos. Aunque YouTube cerró el canal, el archivo sigue vivo aquí.</p>
-                
-                <div class="mt-8">
-                    <p class="text-sm text-zinc-400 mb-3">¿Quieres que vuelva con episodios nuevos?</p>
-                    <button onclick="alert('¡Pronto! Mientras, suscríbete en Fanvue para enterarte primero.')" 
-                            class="px-6 py-3 border border-white/70 hover:bg-white/5 rounded-2xl text-sm font-medium">
-                        Avísame cuando vuelva
-                    </button>
-                </div>
-            </div>
-            
-            <div class="md:col-span-3 bg-zinc-900 rounded-3xl p-8 border border-zinc-800">
-                <h3 class="font-semibold mb-5 flex items-center gap-x-2">
-                    <i class="fas fa-headphones text-sky-400"></i> 
-                    <span>Últimos episodios (próximamente en Spotify)</span>
-                </h3>
-                
-                <div class="space-y-4">
-                    <div class="flex items-center justify-between bg-zinc-950 p-4 rounded-2xl">
-                        <div>
-                            <p class="font-medium">Episodio 142 • El mar y yo</p>
-                            <p class="text-xs text-zinc-500">45 min • 2024</p>
-                        </div>
-                        <button class="px-4 py-1.5 text-xs bg-white text-zinc-950 rounded-full font-semibold">Escuchar</button>
-                    </div>
-                    
-                    <div class="flex items-center justify-between bg-zinc-950 p-4 rounded-2xl">
-                        <div>
-                            <p class="font-medium">Episodio 141 • Conversaciones a medianoche</p>
-                            <p class="text-xs text-zinc-500">38 min • 2024</p>
-                        </div>
-                        <button class="px-4 py-1.5 text-xs bg-white text-zinc-950 rounded-full font-semibold">Escuchar</button>
-                    </div>
-                </div>
-                
-                <p class="text-xs text-center text-zinc-500 mt-6">Muy pronto: reproductor completo + todos los episodios en Spotify for Creators</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Final / Shop + Suscríbete -->
-    <div id="contact" class="max-w-4xl mx-auto px-6 py-16 text-center border-t border-zinc-800">
-        <h2 class="text-4xl font-semibold tracking-tight mb-4">¿Quieres formar parte de esto?</h2>
-        <p class="text-xl text-zinc-400 mb-8 max-w-md mx-auto">Suscríbete a Lia Blue en Fanvue o contacta para colaboraciones, pedidos de Ocean Majesty o proyectos de arte.</p>
-        
-        <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="https://www.fanvue.com/blueblondie.x" target="_blank"
-               class="px-10 py-4 bg-white hover:bg-sky-300 transition-all text-zinc-950 font-bold rounded-3xl text-lg flex items-center justify-center gap-x-3">
-                <span>Entrar en Fanvue ahora</span>
-            </a>
-            <a href="#" onclick="alert('Escríbeme por Instagram o Fanvue para colaboraciones y pedidos.')" 
-               class="px-10 py-4 border border-white/70 hover:bg-white/5 font-semibold rounded-3xl text-lg flex items-center justify-center gap-x-3">
-                Contactar
-            </a>
-        </div>
-    </div>
-
-    <!-- Footer -->
-    <footer class="bg-zinc-900 border-t border-zinc-800 py-10 text-sm text-zinc-400">
-        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-y-4">
-            <div>© MK 47 Archives 2026 • Todo el arte y contenido protegido</div>
-            <div class="flex gap-x-6">
-                <a href="#" class="hover:text-white">Instagram</a>
-                <a href="https://www.fanvue.com/blueblondie.x" class="hover:text-white">Fanvue</a>
-                <a href="#" class="hover:text-white">Radio</a>
-            </div>
-        </div>
-    </footer>
-
-    <script>
-        // Tailwind script
-        function initializeTailwind() {
-            document.documentElement.style.setProperty('--accent', '#67e8f9');
-        }
-        
-        // Mobile menu
-        const mobileBtn = document.getElementById('mobile-menu-btn');
-        if (mobileBtn) {
-            mobileBtn.addEventListener('click', () => {
-                const nav = document.createElement('div');
-                nav.className = 'fixed inset-0 bg-black/90 z-[100] flex flex-col p-8 text-xl';
-                nav.innerHTML = `
-                    <div class="flex justify-end mb-8">
-                        <button class="text-3xl">×</button>
-                    </div>
-                    <a href="#ocean" class="py-3 border-b border-white/10">Ocean Majesty</a>
-                    <a href="#lia" class="py-3 border-b border-white/10">Lia Blue</a>
-                    <a href="#archives" class="py-3 border-b border-white/10">MK 47 Archives</a>
-                    <a href="#radio" class="py-3 border-b border-white/10">Radio Makoto</a>
-                    
-                    <a href="https://www.fanvue.com/blueblondie.x" target="_blank" 
-                       class="mt-auto bg-white text-zinc-950 text-center py-4 rounded-2xl font-semibold">Entrar en Fanvue</a>
-                `;
-                document.body.appendChild(nav);
-                
-                nav.querySelector('button').onclick = () => nav.remove();
-                nav.querySelectorAll('a').forEach(a => a.onclick = () => nav.remove());
-            });
-        }
-        
-        // Smooth scroll for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    e.preventDefault();
-                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                }
-            });
-        });
-        
-        initializeTailwind();
-        console.log('%c[MK47] Web lista. Sube tus fotos reales reemplazando los picsum.', 'color:#666');
-    </script>
 </body>
 </html>
